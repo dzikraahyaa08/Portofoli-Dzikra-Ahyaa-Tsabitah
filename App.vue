@@ -1,11 +1,18 @@
 <script setup>
-// 1. Mengimpor file gambar (Profil & Sertifikat Asli)
+// 1. Mengimpor file gambar (Profil & Sertifikat Asli dari folder src)
 import fotoProfil from './public/foto.jpg'
 import imgSertifSeminar from './seminar.jpg' 
 import imgSertifAnalisis from './dataanasis.jpg' 
-import imgSertifIOT from './iot.jpg' // <-- Tambahan foto ketiga
+import imgSertifIOT from './iot.jpg' 
 
 const portfolioItems = [
+  {
+    title: 'CafeResto App',
+    tech: 'Android / Java / SQLite',
+    image: 'https://picsum.photos/500/300?random=1',
+    desc: 'Aplikasi pemesanan menu restoran dengan sistem login, registrasi, dan kalkulator harga otomatis.',
+    link: 'https://github.com/dzikrahayaa08' 
+  },
   {
     title: 'Database Normalization',
     tech: 'MySQL / SQL',
@@ -24,22 +31,22 @@ const portfolioItems = [
 
 const certificates = [
   {
-    title: 'Seminar Nasional',
-    issuer: 'UIN SUSKA',
-    year: '2025',
+    title: 'Peserta Google Student Ambassador',
+    issuer: 'Google',
+    year: '2026',
     image: imgSertifSeminar 
   },
   {
-    title: 'Seminar Data analis',
-    issuer: 'dibimbing',
+    title: 'Database Design (3NF & ERD)',
+    issuer: 'UIN Suska Riau',
     year: '2025',
     image: imgSertifAnalisis 
   },
   {
-    title: 'Internet of Things (IoT)',
-    issuer: 'dibimbing dan Samsung',
+    title: 'Internet of Things (IoT) Workshop',
+    issuer: 'UIN Suska Riau',
     year: '2025',
-    image: imgSertifIOT // <-- Menggunakan file iot.jpg
+    image: imgSertifIOT
   }
 ]
 </script>
